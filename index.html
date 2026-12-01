@@ -87,11 +87,17 @@
       <div class="container">
         <h2 class="center">जन्मस्थान : श्री क्षेत्र देहू</h2>
         <p class="center muted">इंद्रायणी नदीच्या काठावर वसलेले देहू हे वारकऱ्यांचे महत्त्वाचे तीर्थक्षेत्र आहे.</p>
-        <div class="grid3">
-          <div class="img-ph">छायाचित्र १</div>
-          <div class="img-ph">छायाचित्र २</div>
-          <div class="img-ph">छायाचित्र ३</div>
+        <div class="gallery-carousel" aria-label="संत तुकाराम महाराज छायाचित्र संग्रह">
+          <button class="gallery-control gallery-previous" type="button" aria-label="मागील छायाचित्रे">‹</button>
+          <div class="gallery-viewport">
+            <div class="gallery-track"></div>
+          </div>
+          <button class="gallery-control gallery-next" type="button" aria-label="पुढील छायाचित्रे">›</button>
         </div>
+        <dialog class="gallery-lightbox" aria-label="मोठे छायाचित्र">
+          <button class="lightbox-close" type="button" aria-label="बंद करा">×</button>
+          <img class="lightbox-image" alt="">
+        </dialog>
       </div>
     </section>
 
