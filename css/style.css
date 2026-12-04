@@ -55,9 +55,15 @@ h3 { color: var(--saffron-dark); margin-bottom: 6px; }
 .facts li::before { content: "🚩"; position: absolute; left: 0; font-size: .8rem; top: 9px; }
 
 .tree { display: flex; flex-direction: column; align-items: center; margin: 24px 0; }
-.node { background: #fff; border: 2px solid var(--saffron); border-radius: 8px; padding: 8px 22px; font-weight: 600; }
-.node.main { background: var(--saffron); color: #fff; }
-.line { width: 2px; height: 26px; background: var(--saffron); }
+.tree-chain { display: flex; flex-direction: column; align-items: center; }
+.node { display: grid; place-items: center; min-height: 64px; width: 220px; padding: 10px 12px; border: 2px solid #398b00; background: #fff; font-weight: 600; line-height: 1.4; text-align: center; }
+.line { width: 2px; height: 26px; flex: 0 0 auto; background: #398b00; }
+.tree-branches { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; width: min(500px, 100%); padding-top: 26px; }
+.tree-branches::before { position: absolute; top: 0; right: 25%; left: 25%; height: 2px; background: #398b00; content: ""; }
+.tree-branches::after { position: absolute; top: -13px; left: 50%; width: 2px; height: 14px; background: #398b00; content: ""; }
+.tree-branch { position: relative; display: flex; flex-direction: column; align-items: center; }
+.tree-branch::before { position: absolute; top: -26px; left: 50%; width: 2px; height: 26px; background: #398b00; content: ""; }
+.tree-branch .node { width: 100%; }
 
 .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin: 24px 0; }
 .gallery-carousel { display: flex; align-items: center; gap: 12px; margin: 24px 0; }
@@ -142,6 +148,8 @@ blockquote { font-family: "Tiro Devanagari Marathi", serif; font-size: clamp(1.2
   .payment-qr { align-items: flex-start; }
   .bank-detail { grid-template-columns: 1fr; gap: 2px; }
   .grid3 { grid-template-columns: 1fr; }
+  .tree-branches { gap: 12px; }
+  .tree-branch .node { min-height: 72px; padding-inline: 8px; font-size: .92rem; }
   .gallery-carousel { gap: 6px; }
   .gallery-track { gap: 8px; }
   .gallery-item { flex-basis: calc((100% - 16px) / 3); }
