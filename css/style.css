@@ -49,7 +49,16 @@ h3 { color: var(--saffron-dark); margin-bottom: 6px; }
 .img-ph { background: var(--ph); border-radius: 10px; min-height: 220px; display: grid; place-items: center; color: #8a99aa; font-weight: 600; }
 .img-ph.tall { min-height: 340px; }
 
-.intro { display: grid; grid-template-columns: 1fr 1.4fr; gap: 40px; align-items: center; }
+.intro { display: grid; grid-template-columns: 1fr 1.4fr; gap: 40px; align-items: start; }
+.intro-gallery { display: flex; flex-direction: column; gap: 20px; }
+.intro-gallery .img-ph { width: 100%; min-height: 260px; }
+.intro-gallery .img-ph span { display: inline-block; }
+.intro-gallery .gallery-image { min-height: 220px; }
+.intro-copy p { line-height: 1.85; margin-bottom: 14px; }
+.intro-copy h2 { text-align: center; }
+.intro-heading { font-family: "Tiro Devanagari Marathi", serif; color: var(--maroon); font-size: 1.35rem; line-height: 1.6; margin: 8px 0 18px; text-align: center; }
+.intro-quote { margin: 18px 0; padding: 12px 18px; border-right: 4px solid var(--saffron); background: var(--cream); color: var(--maroon); font-size: 1.05rem; line-height: 1.7; text-align: center; }
+.intro-closing { margin-top: 22px; color: var(--maroon); font-family: "Tiro Devanagari Marathi", serif; font-size: 1.2rem; font-weight: 700; text-align: center; }
 .facts { margin-top: 16px; list-style: none; }
 .facts li { padding: 6px 0 6px 22px; position: relative; border-bottom: 1px dashed #eadbc8; }
 .facts li::before { content: "🚩"; position: absolute; left: 0; font-size: .8rem; top: 9px; }
