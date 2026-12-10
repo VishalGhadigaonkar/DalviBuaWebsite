@@ -134,6 +134,10 @@ blockquote { font-family: "Tiro Devanagari Marathi", serif; font-size: clamp(1.2
 /* Footer */
 .footer { background: #2b1410; color: #e9d8c5; padding: 36px 0; text-align: center; font-size: .95rem; }
 .footer a:hover { color: var(--saffron); }
+.follow { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; }
+.social-icon { display: inline-flex; width: 34px; height: 34px; align-items: center; justify-content: center; border: 1px solid currentColor; border-radius: 50%; transition: color .2s, background .2s, transform .2s; }
+.social-icon svg { width: 18px; height: 18px; fill: currentColor; }
+.social-icon:hover { background: var(--saffron); color: #fff; transform: translateY(-2px); }
 .footer-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 20px; margin: 14px 0; }
 .copy { opacity: .7; font-size: .85rem; }
 
